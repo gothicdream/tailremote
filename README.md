@@ -4,7 +4,7 @@
 
 <img src="docs/assets/logo.png" width="88" height="88" alt="TailRemote" />
 
-# TailRemote
+# tail remote
 
 **The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux) over Tailscale & LAN.**
 
